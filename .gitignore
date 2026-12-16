@@ -1,0 +1,14 @@
+# Originales descargados de Drive (pesados, no se publican)
+originales/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Netlify
+.netlify/
